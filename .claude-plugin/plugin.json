@@ -1,6 +1,6 @@
 {
   "name": "pixel-scenes",
   "version": "1.0.0",
-  "description": "Pixel-art backdrops for the Claude desktop app, switched with /scene: a snowy Christmas village and a laboratory, each with a day and a night version. Also two Christmas color themes for the terminal.",
+  "description": "Pixel-art backdrops for the Claude desktop app, switched with /scene: a snowy Christmas village and a laboratory, each with a day and a night version.",
   "license": "MIT"
 }
