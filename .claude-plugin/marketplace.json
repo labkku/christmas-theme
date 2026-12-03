@@ -1,5 +1,5 @@
 {
-  "name": "christmas-theme",
+  "name": "pixel-scenes",
   "owner": { "name": "labkku" },
   "plugins": [{ "name": "pixel-scenes", "source": "./" }]
 }

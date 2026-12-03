@@ -12,7 +12,7 @@ Claude 데스크톱 앱의 배경을 코드로 그린 픽셀아트 장면으로 
 ### 데스크톱 앱에서
 
 1. 입력창 옆의 **+** 를 누릅니다.
-2. **Plugins** → **Add marketplace** 를 고르고 `labkku/christmas-theme` 을 입력합니다.
+2. **Plugins** → **Add marketplace** 를 고르고 `labkku/pixel-scenes` 을 입력합니다.
 3. **Add plugin** 에서 `pixel-scenes` 를 추가합니다.
 
 ### 터미널의 Claude Code에서
@@ -20,7 +20,7 @@ Claude 데스크톱 앱의 배경을 코드로 그린 픽셀아트 장면으로 
 Claude Code 입력창에 아래 한 줄을 입력합니다.
 
 ```
-/plugin install pixel-scenes --marketplace labkku/christmas-theme
+/plugin install pixel-scenes --marketplace labkku/pixel-scenes
 ```
 
 `Add marketplace?` 라고 물으면 `y` 를 누르고, 설치 범위는 맨 위의 user 를 Enter 로 고릅니다.
@@ -28,12 +28,12 @@ Claude Code 입력창에 아래 한 줄을 입력합니다.
 ### 셸에서
 
 ```
-claude plugin install pixel-scenes --marketplace labkku/christmas-theme
+claude plugin install pixel-scenes --marketplace labkku/pixel-scenes
 ```
 
 설치한 뒤 새로 여는 세션부터 적용됩니다. 이미 열려 있는 세션은 다시 시작하세요.
 
-> 이 플러그인의 예전 이름은 `christmas-theme` 입니다. 그 이름으로 설치했다면 지우고 `pixel-scenes` 로 다시 설치하세요.
+> 이 플러그인과 저장소의 예전 이름은 `christmas-theme` 입니다. 그 이름으로 설치했거나 마켓플레이스를 추가했다면 지우고 `pixel-scenes` 로 다시 설치하세요.
 
 ## 사용법
 
