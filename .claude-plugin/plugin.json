@@ -1,0 +1,6 @@
+{
+  "name": "christmas-theme",
+  "description": "Christmas themes for Claude Code: terminal colors and a snowy pixel-art village backdrop.",
+  "owner": { "name": "<계정>" },
+  "plugins": [{ "name": "christmas-theme", "source": "./" }]
+}

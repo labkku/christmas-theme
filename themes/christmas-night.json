@@ -1,0 +1,72 @@
+{
+  "name": "Christmas Night",
+  "base": "dark",
+  "overrides": {
+    "claude": "rgb(226,54,68)",
+    "claudeShimmer": "rgb(255,128,138)",
+    "clawd_body": "rgb(214,40,57)",
+    "claudeBlue_FOR_SYSTEM_SPINNER": "rgb(92,190,122)",
+    "claudeBlueShimmer_FOR_SYSTEM_SPINNER": "rgb(156,226,176)",
+    "briefLabelClaude": "rgb(226,54,68)",
+    "briefLabelYou": "rgb(120,200,140)",
+
+    "text": "rgb(250,247,240)",
+    "inactive": "rgb(168,180,170)",
+    "inactiveShimmer": "rgb(205,215,207)",
+    "subtle": "rgb(72,96,80)",
+
+    "promptBorder": "rgb(46,139,87)",
+    "promptBorderShimmer": "rgb(120,200,140)",
+    "bashBorder": "rgb(226,54,68)",
+
+    "permission": "rgb(120,200,140)",
+    "permissionShimmer": "rgb(170,230,185)",
+    "suggestion": "rgb(255,210,90)",
+    "remember": "rgb(255,210,90)",
+    "autoAccept": "rgb(255,196,40)",
+    "autoAcceptShimmer": "rgb(255,228,140)",
+    "skill": "rgb(255,196,40)",
+    "merged": "rgb(255,196,40)",
+    "effortUltra": "rgb(255,196,40)",
+    "planMode": "rgb(46,160,100)",
+    "ide": "rgb(120,200,140)",
+    "background": "rgb(46,160,100)",
+
+    "success": "rgb(72,196,118)",
+    "error": "rgb(240,72,88)",
+    "warning": "rgb(255,200,60)",
+    "warningShimmer": "rgb(255,228,130)",
+
+    "diffAdded": "rgb(24,84,46)",
+    "diffRemoved": "rgb(118,30,42)",
+    "diffAddedDimmed": "rgb(58,86,66)",
+    "diffRemovedDimmed": "rgb(104,64,70)",
+    "diffAddedWord": "rgb(52,170,98)",
+    "diffRemovedWord": "rgb(190,70,88)",
+
+    "userMessageBackground": "rgb(26,52,38)",
+    "userMessageBackgroundHover": "rgb(36,68,50)",
+    "composerSidebarBackground": "rgb(20,40,29)",
+    "selectionBg": "rgb(122,28,40)",
+    "bashMessageBackgroundColor": "rgb(62,28,34)",
+    "memoryBackgroundColor": "rgb(30,56,46)",
+
+    "rate_limit_fill": "rgb(226,54,68)",
+    "rate_limit_empty": "rgb(58,82,66)",
+
+    "rainbow_red": "rgb(226,54,68)",
+    "rainbow_orange": "rgb(250,247,240)",
+    "rainbow_yellow": "rgb(255,196,40)",
+    "rainbow_green": "rgb(72,196,118)",
+    "rainbow_blue": "rgb(226,54,68)",
+    "rainbow_indigo": "rgb(250,247,240)",
+    "rainbow_violet": "rgb(72,196,118)",
+    "rainbow_red_shimmer": "rgb(255,140,148)",
+    "rainbow_orange_shimmer": "rgb(255,255,255)",
+    "rainbow_yellow_shimmer": "rgb(255,230,150)",
+    "rainbow_green_shimmer": "rgb(160,232,184)",
+    "rainbow_blue_shimmer": "rgb(255,140,148)",
+    "rainbow_indigo_shimmer": "rgb(255,255,255)",
+    "rainbow_violet_shimmer": "rgb(160,232,184)"
+  }
+}
