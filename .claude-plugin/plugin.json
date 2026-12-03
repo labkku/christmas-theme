@@ -1,6 +1,6 @@
 {
-  "name": "christmas-theme",
-  "description": "Christmas themes for Claude Code: terminal colors and a snowy pixel-art village backdrop.",
-  "owner": { "name": "<계정>" },
-  "plugins": [{ "name": "christmas-theme", "source": "./" }]
+  "name": "pixel-scenes",
+  "version": "1.0.0",
+  "description": "Pixel-art backdrops for the Claude desktop app, switched with /scene: a snowy Christmas village and a laboratory, each with a day and a night version. Also two Christmas color themes for the terminal.",
+  "license": "MIT"
 }
